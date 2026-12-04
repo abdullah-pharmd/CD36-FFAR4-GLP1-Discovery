@@ -1,0 +1,83 @@
+{
+  "Benchmark": "CD36_5LGD_PUBCHEM_AID590162",
+  "Assay_Description": "Antagonist activity at human CD36-oxLDL binding at 10 uM after 2 hrs by ELISA (PubChem AID 590162; PMID 21295889)",
+  "N_Total": 26,
+  "Bootstrap_Resamples": 20000,
+  "Bootstrap_Seed": 42,
+  "Split_Strict_ge40_vs_le15": {
+    "N_Actives": 7,
+    "N_Inactives": 10,
+    "Active_Mean_MW": 298.93,
+    "Inactive_Mean_MW": 307.45,
+    "MW_ttest_p": 0.4779,
+    "MW_MWU_p": 0.5896,
+    "Vina_dG": {
+      "ROC_AUC": 0.6143,
+      "Bootstrap_95CI": [
+        0.3,
+        0.8857
+      ],
+      "MannWhitney_p_one_sided": 0.23735
+    },
+    "LE": {
+      "ROC_AUC": 0.6571,
+      "Bootstrap_95CI": [
+        0.3571,
+        0.9143
+      ],
+      "MannWhitney_p_one_sided": 0.15739
+    }
+  },
+  "Split_Broad_ge30_vs_lt25": {
+    "N_Actives": 10,
+    "N_Inactives": 12,
+    "Active_Mean_MW": 301.84,
+    "Inactive_Mean_MW": 304.6,
+    "MW_ttest_p": 0.7952,
+    "MW_MWU_p": 0.9736,
+    "Vina_dG": {
+      "ROC_AUC": 0.525,
+      "Bootstrap_95CI": [
+        0.2667,
+        0.775
+      ],
+      "MannWhitney_p_one_sided": 0.43453
+    },
+    "LE": {
+      "ROC_AUC": 0.6083,
+      "Bootstrap_95CI": [
+        0.35,
+        0.85
+      ],
+      "MannWhitney_p_one_sided": 0.20491
+    }
+  },
+  "Spearman_All_26": {
+    "Neg_Vina_dG_rho": 0.1308,
+    "Neg_Vina_dG_p": 0.5242,
+    "LE_rho": 0.2789,
+    "LE_p": 0.1677
+  },
+  "CrossRef_Citation": {
+    "doi": "10.1016/j.ejmech.2011.01.022",
+    "title": "Synthesis and structure\u2013activity relationship of N-(2-arylethyl) isoquinoline derivatives as human scavenger receptor CD36 antagonists",
+    "journal": "European Journal of Medicinal Chemistry",
+    "volume": "46",
+    "issue": "4",
+    "page": "1066-1073",
+    "year": 2011,
+    "authors": [
+      "Wang Y",
+      "Wang L",
+      "Xu Y",
+      "Li Y",
+      "Jiang J",
+      "Si S",
+      "Li Y",
+      "Ren G",
+      "Shan Y",
+      "Hong B",
+      "Song D"
+    ]
+  }
+}
