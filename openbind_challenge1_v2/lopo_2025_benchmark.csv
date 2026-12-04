@@ -1,0 +1,15 @@
+target_pdb,template_pdb,tanimoto,mcs_atoms,pb_pass_all,rmsd_29hn,success_1_5A
+9RM7,7I9U,0.597,24.0,False,2.558,False
+7HOO,7H2S,0.518,15.0,True,1.105,True
+9RM6,7I9W,0.765,21.0,True,0.301,True
+7I9P,7I9J,0.462,16.0,True,3.116,False
+7I9L,7I9K,0.83,,False,99.0,False
+7I9Y,7I9U,0.603,25.0,False,2.055,False
+7I9S,7I9T,0.667,19.0,True,0.499,True
+7I9J,7I9K,0.846,,False,99.0,False
+7I9K,7I9J,0.846,28.0,False,1.142,False
+7I9M,7I9L,0.719,29.0,True,1.748,False
+7IAI,7IA0,0.526,,False,99.0,False
+7IAM,7IAB,0.702,,False,99.0,False
+9RM4,7HPB,0.516,,False,99.0,False
+7HPF,7HPC,0.556,15.0,False,0.91,False
