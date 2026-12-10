@@ -1,0 +1,62 @@
+{
+  "why_this_is_here": "Protocol A claims reversible, palmitate-mimetic CD36 (5LGD) lipid-tunnel engagement for its Tier-1A leads. The only empirical retrospective benchmark available for human CD36 in this repository (PubChem AID 590162, N-(2-arylethyl)isoquinoline CD36 antagonists) does not separate actives from inactives better than chance. Protocol A must therefore present its CD36 numbers as unvalidated relative affinity ordering, not as validated discrimination. This file is the machine-readable form of that disclosure.",
+  "required_manuscript_statement": "Docking-score discrimination was validated prospectively for FFAR4 (8G59) only. An empirical human CD36 (5LGD) retrospective benchmark (PubChem AID 590162, n = 26) gave ROC-AUC values indistinguishable from random (95% CI spanning 0.5), so all CD36 affinities reported here are treated as unvalidated, hypothesis-generating relative rankings within a single palmitate-mimetic reference window, and no CD36 enrichment or discrimination claim is made.",
+  "source": "protocol_b_hepatic_cd36_dpp4/results/roc_cd36_pubchem590162_audit.json",
+  "empirical_cd36_benchmark": {
+    "assay": "Antagonist activity at human CD36-oxLDL binding at 10 uM after 2 hrs by ELISA (PubChem AID 590162; PMID 21295889)",
+    "n_total": 26,
+    "strict_split": {
+      "n_actives": 7,
+      "n_inactives": 10,
+      "vina_dG_auc": 0.6143,
+      "vina_dG_95CI": [
+        0.3,
+        0.8857
+      ],
+      "vina_dG_p": 0.23735,
+      "LE_auc": 0.6571,
+      "LE_95CI": [
+        0.3571,
+        0.9143
+      ],
+      "LE_p": 0.15739
+    },
+    "broad_split": {
+      "vina_dG_auc": 0.525,
+      "vina_dG_95CI": [
+        0.2667,
+        0.775
+      ],
+      "vina_dG_p": 0.43453
+    },
+    "spearman_all": {
+      "Neg_Vina_dG_rho": 0.1308,
+      "Neg_Vina_dG_p": 0.5242,
+      "LE_rho": 0.2789,
+      "LE_p": 0.1677
+    },
+    "citation": {
+      "doi": "10.1016/j.ejmech.2011.01.022",
+      "title": "Synthesis and structure\u2013activity relationship of N-(2-arylethyl) isoquinoline derivatives as human scavenger receptor CD36 antagonists",
+      "journal": "European Journal of Medicinal Chemistry",
+      "volume": "46",
+      "issue": "4",
+      "page": "1066-1073",
+      "year": 2011,
+      "authors": [
+        "Wang Y",
+        "Wang L",
+        "Xu Y",
+        "Li Y",
+        "Jiang J",
+        "Si S",
+        "Li Y",
+        "Ren G",
+        "Shan Y",
+        "Hong B",
+        "Song D"
+      ]
+    }
+  },
+  "verdict": "NULL / uninformative: 95% CI [0.3, 0.8857] includes 0.5 and one-sided p = 0.23735."
+}

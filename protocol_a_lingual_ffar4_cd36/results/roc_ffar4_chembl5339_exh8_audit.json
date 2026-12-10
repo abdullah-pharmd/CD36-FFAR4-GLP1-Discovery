@@ -1,0 +1,204 @@
+{
+  "benchmark": "FFAR4 8G59 (altLoc-clean, Chain R) vs ChEMBL5339 experimental actives/inactives",
+  "protocol": "Protocol A -- lingual FFAR4 / CD36, salivary pH 6.8",
+  "receptor_pdbqt": "structures/8G59_FFAR4_clean.pdbqt",
+  "grid_box": {
+    "center_x": 98.09,
+    "center_y": 123.78,
+    "center_z": 117.74,
+    "size_x": 22.0,
+    "size_y": 22.0,
+    "size_z": 22.0
+  },
+  "active_threshold": "pChEMBL >= 6.5",
+  "inactive_threshold": "> 10,000 nM",
+  "n_actives": 15,
+  "n_inactives": 15,
+  "docking": {
+    "engine": "AutoDock Vina v1.2.7",
+    "exhaustiveness": 8,
+    "rationale": "Matches the exhaustiveness = 8 search effort used for every primary Protocol A prospective docking result, replacing the archived exhaustiveness = 6 benchmark.",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "num_modes": 9,
+    "ligand_inputs": "published salivary pH 6.8 PDBQT (results/benchmark_poses/FFAR_*_pH6.8.pdbqt)"
+  },
+  "primary_seed42": {
+    "vina_dG": {
+      "point": 0.7422,
+      "bootstrap_95CI": [
+        0.5511,
+        0.8978
+      ],
+      "bootstrap_median": 0.7467,
+      "bootstrap_frac_le_0.5": 0.0084,
+      "n_resamples": 20000,
+      "seed": 42,
+      "score_column": "Vina_dG_seed42",
+      "mannwhitney_p_one_sided": 0.012551,
+      "EF20pct": 1.667,
+      "mean_active": -10.349,
+      "mean_inactive": -9.401
+    },
+    "ligand_efficiency": {
+      "point": 0.7556,
+      "bootstrap_95CI": [
+        0.56,
+        0.92
+      ],
+      "bootstrap_median": 0.76,
+      "bootstrap_frac_le_0.5": 0.0058,
+      "n_resamples": 20000,
+      "seed": 42,
+      "score_column": "LE_seed42",
+      "mannwhitney_p_one_sided": 0.0090333,
+      "EF20pct": 1.333,
+      "mean_active": 0.434,
+      "mean_inactive": 0.399
+    }
+  },
+  "seed_consensus_mean_of_3": {
+    "vina_dG": {
+      "point": 0.7289,
+      "bootstrap_95CI": [
+        0.5333,
+        0.8889
+      ],
+      "bootstrap_median": 0.7333,
+      "bootstrap_frac_le_0.5": 0.0129,
+      "n_resamples": 20000,
+      "seed": 42,
+      "score_column": "Vina_dG_mean",
+      "mannwhitney_p_one_sided": 0.017199,
+      "EF20pct": 1.667,
+      "mean_active": -10.323,
+      "mean_inactive": -9.416
+    },
+    "ligand_efficiency": {
+      "point": 0.7556,
+      "bootstrap_95CI": [
+        0.56,
+        0.92
+      ],
+      "bootstrap_median": 0.76,
+      "bootstrap_frac_le_0.5": 0.0058,
+      "n_resamples": 20000,
+      "seed": 42,
+      "score_column": "LE_mean",
+      "mannwhitney_p_one_sided": 0.0090269,
+      "EF20pct": 1.333,
+      "mean_active": 0.433,
+      "mean_inactive": 0.4
+    }
+  },
+  "per_seed_auc_vina_dG": {
+    "seed42": 0.7422,
+    "seed43": 0.72,
+    "seed44": 0.7244
+  },
+  "per_seed_auc_LE": {
+    "seed42": 0.7556,
+    "seed43": 0.7556,
+    "seed44": 0.7556
+  },
+  "seed_stability": {
+    "max_per_ligand_dG_range_kcal_mol": 0.398,
+    "median_per_ligand_dG_sd_kcal_mol": 0.011,
+    "n_ligands_with_range_gt_0.5": 0
+  },
+  "size_confounder_controls": {
+    "MW_Da": {
+      "active_mean": 333.542,
+      "inactive_mean": 334.168,
+      "ttest_p": 0.9414,
+      "mannwhitney_p_two_sided": 0.8035
+    },
+    "Heavy_Atoms": {
+      "active_mean": 23.867,
+      "inactive_mean": 23.6,
+      "ttest_p": 0.7067,
+      "mannwhitney_p_two_sided": 0.7046
+    },
+    "RotB": {
+      "active_mean": 5.2,
+      "inactive_mean": 5.133,
+      "ttest_p": 0.9001,
+      "mannwhitney_p_two_sided": 0.9153
+    },
+    "spearman_negdG_vs_heavy_atoms": {
+      "rho": 0.6178,
+      "p": 0.0003
+    },
+    "spearman_negdG_vs_rotb": {
+      "rho": 0.1992,
+      "p": 0.2914
+    }
+  },
+  "scaffold_redundancy_controls": {
+    "murcko_collapsed_vina_dG": {
+      "n_groups": 17,
+      "n_active_groups": 9,
+      "n_inactive_groups": 8,
+      "scaffold_column": "Murcko_Scaffold",
+      "point": 0.5972,
+      "bootstrap_95CI": [
+        0.3056,
+        0.8611
+      ],
+      "bootstrap_median": 0.6111,
+      "bootstrap_frac_le_0.5": 0.2646,
+      "n_resamples": 20000,
+      "seed": 42
+    },
+    "murcko_collapsed_LE": {
+      "n_groups": 17,
+      "n_active_groups": 9,
+      "n_inactive_groups": 8,
+      "scaffold_column": "Murcko_Scaffold",
+      "point": 0.6806,
+      "bootstrap_95CI": [
+        0.3889,
+        0.9444
+      ],
+      "bootstrap_median": 0.6806,
+      "bootstrap_frac_le_0.5": 0.1182,
+      "n_resamples": 20000,
+      "seed": 42
+    },
+    "generic_murcko_collapsed_vina_dG": {
+      "n_groups": 15,
+      "n_active_groups": 8,
+      "n_inactive_groups": 7,
+      "scaffold_column": "Murcko_Generic",
+      "point": 0.6071,
+      "bootstrap_95CI": [
+        0.2857,
+        0.8929
+      ],
+      "bootstrap_median": 0.6071,
+      "bootstrap_frac_le_0.5": 0.2621,
+      "n_resamples": 20000,
+      "seed": 42
+    },
+    "n_unique_murcko_scaffolds": 15,
+    "n_unique_generic_scaffolds": 13
+  },
+  "exhaustiveness_6_vs_8_agreement": {
+    "n_matched": 30,
+    "archived_exh6_auc_vina_dG": 0.7333,
+    "archived_exh6_auc_LE": 0.7556,
+    "new_exh8_auc_vina_dG": 0.7422,
+    "new_exh8_auc_LE": 0.7556,
+    "mean_delta_dG_exh8_minus_exh6": 0.013,
+    "max_abs_delta_dG": 0.148,
+    "n_ligands_improved_by_exh8": 10,
+    "n_ligands_unchanged_within_0.01": 12,
+    "pearson_r": 0.9996,
+    "pearson_p": 2.6e-44,
+    "spearman_rho": 0.9973,
+    "spearman_p": 2.25e-33
+  }
+}

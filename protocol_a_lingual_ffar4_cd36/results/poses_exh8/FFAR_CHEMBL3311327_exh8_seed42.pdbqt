@@ -1,0 +1,540 @@
+MODEL 1
+REMARK VINA RESULT:    -9.160      0.000      0.000
+REMARK INTER + INTRA:         -13.210
+REMARK INTER:                 -12.373
+REMARK INTRA:                  -0.837
+REMARK UNBOUND:                -0.837
+REMARK  Name = 
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3
+REMARK    2  A    between atoms: C_3  and  C_4
+REMARK    3  A    between atoms: C_6  and  C_7
+REMARK    4  A    between atoms: C_8  and  N_9
+REMARK    5  A    between atoms: N_9  and  S_10
+REMARK    6  A    between atoms: S_10  and  C_13
+REMARK    7  A    between atoms: C_16  and  O_17
+REMARK    8  A    between atoms: O_17  and  C_18
+REMARK    9  A    between atoms: C_21  and  C_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N   UNL     1      96.488 120.617 116.391  0.00  0.00    +0.000 N 
+ATOM      2  H   UNL     1      96.802 119.812 116.864  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1   7
+ATOM      3  C   UNL     1      96.550 124.417 118.271  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1      95.373 123.661 118.244  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1      95.336 122.386 117.654  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1      94.026 121.645 117.675  0.00  0.00    +0.000 C 
+ATOM      7  C   UNL     1      96.501 121.883 117.046  0.00  0.00    +0.000 A 
+ATOM      8  C   UNL     1      97.709 122.599 117.122  0.00  0.00    +0.000 A 
+ATOM      9  C   UNL     1      99.013 122.078 116.581  0.00  0.00    +0.000 C 
+ATOM     10  C   UNL     1      97.714 123.871 117.720  0.00  0.00    +0.000 A 
+BRANCH   3  11
+ATOM     11  C   UNL     1      96.568 125.780 118.922  0.00  0.00    +0.000 C 
+BRANCH  11  13
+ATOM     12  C   UNL     1      98.558 126.627 120.207  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      97.484 125.831 120.111  0.00  0.00    +0.000 C 
+ENDBRANCH  11  13
+ENDBRANCH   3  11
+ENDBRANCH   1   7
+BRANCH   1  14
+ATOM     14  S   UNL     1      95.934 120.504 114.802  0.00  0.00    +0.000 S 
+ATOM     15  O   UNL     1      95.579 119.112 114.610  0.00  0.00    +0.000 OA
+ATOM     16  O   UNL     1      94.978 121.552 114.522  0.00  0.00    +0.000 OA
+BRANCH  14  17
+ATOM     17  C   UNL     1      97.394 120.809 113.841  0.00  0.00    +0.000 A 
+ATOM     18  C   UNL     1      98.396 119.838 113.778  0.00  0.00    +0.000 A 
+ATOM     19  C   UNL     1      99.554 120.098 113.042  0.00  0.00    +0.000 A 
+ATOM     20  C   UNL     1      99.723 121.321 112.383  0.00  0.00    +0.000 A 
+ATOM     21  C   UNL     1      98.723 122.293 112.468  0.00  0.00    +0.000 A 
+ATOM     22  C   UNL     1      97.559 122.041 113.202  0.00  0.00    +0.000 A 
+BRANCH  20  23
+ATOM     23  O   UNL     1     100.902 121.439 111.700  0.00  0.00    +0.000 OA
+ATOM     24  C   UNL     1     101.599 122.673 111.826  0.00  0.00    +0.000 C 
+ENDBRANCH  20  23
+ENDBRANCH  14  17
+ENDBRANCH   1  14
+TORSDOF 6
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -8.887      0.158      2.083
+REMARK INTER + INTRA:         -12.841
+REMARK INTER:                 -12.305
+REMARK INTRA:                  -0.536
+REMARK UNBOUND:                -0.837
+REMARK  Name = 
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3
+REMARK    2  A    between atoms: C_3  and  C_4
+REMARK    3  A    between atoms: C_6  and  C_7
+REMARK    4  A    between atoms: C_8  and  N_9
+REMARK    5  A    between atoms: N_9  and  S_10
+REMARK    6  A    between atoms: S_10  and  C_13
+REMARK    7  A    between atoms: C_16  and  O_17
+REMARK    8  A    between atoms: O_17  and  C_18
+REMARK    9  A    between atoms: C_21  and  C_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N   UNL     1      96.482 120.582 116.334  0.00  0.00    +0.000 N 
+ATOM      2  H   UNL     1      96.762 119.772 116.818  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1   7
+ATOM      3  C   UNL     1      96.554 124.323 118.331  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1      97.707 123.831 117.710  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1      97.700 122.608 117.017  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1      98.987 122.160 116.378  0.00  0.00    +0.000 C 
+ATOM      7  C   UNL     1      96.514 121.851 116.983  0.00  0.00    +0.000 A 
+ATOM      8  C   UNL     1      95.329 122.361 117.543  0.00  0.00    +0.000 A 
+ATOM      9  C   UNL     1      94.004 121.652 117.457  0.00  0.00    +0.000 C 
+ATOM     10  C   UNL     1      95.368 123.587 118.228  0.00  0.00    +0.000 A 
+BRANCH   3  11
+ATOM     11  C   UNL     1      96.582 125.645 119.060  0.00  0.00    +0.000 C 
+BRANCH  11  13
+ATOM     12  C   UNL     1      98.523 126.631 120.320  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      97.606 125.667 120.159  0.00  0.00    +0.000 C 
+ENDBRANCH  11  13
+ENDBRANCH   3  11
+ENDBRANCH   1   7
+BRANCH   1  14
+ATOM     14  S   UNL     1      95.961 120.475 114.733  0.00  0.00    +0.000 S 
+ATOM     15  O   UNL     1      95.584 119.091 114.537  0.00  0.00    +0.000 OA
+ATOM     16  O   UNL     1      95.033 121.542 114.429  0.00  0.00    +0.000 OA
+BRANCH  14  17
+ATOM     17  C   UNL     1      97.449 120.750 113.805  0.00  0.00    +0.000 A 
+ATOM     18  C   UNL     1      97.556 121.878 112.989  0.00  0.00    +0.000 A 
+ATOM     19  C   UNL     1      98.718 122.072 112.241  0.00  0.00    +0.000 A 
+ATOM     20  C   UNL     1      99.764 121.144 112.290  0.00  0.00    +0.000 A 
+ATOM     21  C   UNL     1      99.639 120.008 113.095  0.00  0.00    +0.000 A 
+ATOM     22  C   UNL     1      98.478 119.807 113.849  0.00  0.00    +0.000 A 
+BRANCH  20  23
+ATOM     23  O   UNL     1     100.842 121.460 111.509  0.00  0.00    +0.000 OA
+ATOM     24  C   UNL     1     101.606 122.595 111.895  0.00  0.00    +0.000 C 
+ENDBRANCH  20  23
+ENDBRANCH  14  17
+ENDBRANCH   1  14
+TORSDOF 6
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.240      2.083      3.263
+REMARK INTER + INTRA:         -11.967
+REMARK INTER:                 -11.582
+REMARK INTRA:                  -0.385
+REMARK UNBOUND:                -0.837
+REMARK  Name = 
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3
+REMARK    2  A    between atoms: C_3  and  C_4
+REMARK    3  A    between atoms: C_6  and  C_7
+REMARK    4  A    between atoms: C_8  and  N_9
+REMARK    5  A    between atoms: N_9  and  S_10
+REMARK    6  A    between atoms: S_10  and  C_13
+REMARK    7  A    between atoms: C_16  and  O_17
+REMARK    8  A    between atoms: O_17  and  C_18
+REMARK    9  A    between atoms: C_21  and  C_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N   UNL     1      97.196 123.679 116.849  0.00  0.00    +0.000 N 
+ATOM      2  H   UNL     1      97.263 124.240 116.043  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1   7
+ATOM      3  C   UNL     1      98.570 125.088 120.605  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1      99.317 124.149 119.887  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1      98.898 123.689 118.626  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1      99.768 122.681 117.926  0.00  0.00    +0.000 C 
+ATOM      7  C   UNL     1      97.680 124.161 118.100  0.00  0.00    +0.000 A 
+ATOM      8  C   UNL     1      96.951 125.154 118.777  0.00  0.00    +0.000 A 
+ATOM      9  C   UNL     1      95.694 125.774 118.227  0.00  0.00    +0.000 C 
+ATOM     10  C   UNL     1      97.397 125.594 120.035  0.00  0.00    +0.000 A 
+BRANCH   3  11
+ATOM     11  C   UNL     1      99.046 125.576 121.953  0.00  0.00    +0.000 C 
+BRANCH  11  13
+ATOM     12  C   UNL     1     100.299 127.587 121.108  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      99.403 127.035 121.937  0.00  0.00    +0.000 C 
+ENDBRANCH  11  13
+ENDBRANCH   3  11
+ENDBRANCH   1   7
+BRANCH   1  14
+ATOM     14  S   UNL     1      96.508 122.142 116.756  0.00  0.00    +0.000 S 
+ATOM     15  O   UNL     1      96.940 121.447 117.952  0.00  0.00    +0.000 OA
+ATOM     16  O   UNL     1      95.103 122.234 116.425  0.00  0.00    +0.000 OA
+BRANCH  14  17
+ATOM     17  C   UNL     1      97.356 121.400 115.384  0.00  0.00    +0.000 A 
+ATOM     18  C   UNL     1      98.240 122.167 114.622  0.00  0.00    +0.000 A 
+ATOM     19  C   UNL     1      98.881 121.583 113.528  0.00  0.00    +0.000 A 
+ATOM     20  C   UNL     1      98.638 120.249 113.184  0.00  0.00    +0.000 A 
+ATOM     21  C   UNL     1      97.738 119.496 113.942  0.00  0.00    +0.000 A 
+ATOM     22  C   UNL     1      97.091 120.072 115.040  0.00  0.00    +0.000 A 
+BRANCH  20  23
+ATOM     23  O   UNL     1      99.335 119.808 112.092  0.00  0.00    +0.000 OA
+ATOM     24  C   UNL     1     100.712 120.159 112.023  0.00  0.00    +0.000 C 
+ENDBRANCH  20  23
+ENDBRANCH  14  17
+ENDBRANCH   1  14
+TORSDOF 6
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -7.996      2.048      2.788
+REMARK INTER + INTRA:         -11.637
+REMARK INTER:                 -11.152
+REMARK INTRA:                  -0.485
+REMARK UNBOUND:                -0.837
+REMARK  Name = 
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3
+REMARK    2  A    between atoms: C_3  and  C_4
+REMARK    3  A    between atoms: C_6  and  C_7
+REMARK    4  A    between atoms: C_8  and  N_9
+REMARK    5  A    between atoms: N_9  and  S_10
+REMARK    6  A    between atoms: S_10  and  C_13
+REMARK    7  A    between atoms: C_16  and  O_17
+REMARK    8  A    between atoms: O_17  and  C_18
+REMARK    9  A    between atoms: C_21  and  C_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N   UNL     1      97.363 123.606 116.802  0.00  0.00    +0.000 N 
+ATOM      2  H   UNL     1      97.503 124.158 116.000  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1   7
+ATOM      3  C   UNL     1      98.612 125.075 120.579  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1      97.368 125.440 120.055  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1      96.919 124.943 118.819  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1      95.565 125.389 118.337  0.00  0.00    +0.000 C 
+ATOM      7  C   UNL     1      97.762 124.089 118.083  0.00  0.00    +0.000 A 
+ATOM      8  C   UNL     1      98.986 123.658 118.624  0.00  0.00    +0.000 A 
+ATOM      9  C   UNL     1      99.890 122.670 117.937  0.00  0.00    +0.000 C 
+ATOM     10  C   UNL     1      99.406 124.173 119.862  0.00  0.00    +0.000 A 
+BRANCH   3  11
+ATOM     11  C   UNL     1      99.068 125.614 121.914  0.00  0.00    +0.000 C 
+BRANCH  11  13
+ATOM     12  C   UNL     1     100.207 127.634 120.939  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      99.402 127.077 121.855  0.00  0.00    +0.000 C 
+ENDBRANCH  11  13
+ENDBRANCH   3  11
+ENDBRANCH   1   7
+BRANCH   1  14
+ATOM     14  S   UNL     1      96.651 122.082 116.669  0.00  0.00    +0.000 S 
+ATOM     15  O   UNL     1      97.065 121.353 117.850  0.00  0.00    +0.000 OA
+ATOM     16  O   UNL     1      95.250 122.205 116.333  0.00  0.00    +0.000 OA
+BRANCH  14  17
+ATOM     17  C   UNL     1      97.495 121.360 115.285  0.00  0.00    +0.000 A 
+ATOM     18  C   UNL     1      98.386 122.135 114.538  0.00  0.00    +0.000 A 
+ATOM     19  C   UNL     1      99.024 121.567 113.434  0.00  0.00    +0.000 A 
+ATOM     20  C   UNL     1      98.771 120.241 113.064  0.00  0.00    +0.000 A 
+ATOM     21  C   UNL     1      97.864 119.481 113.808  0.00  0.00    +0.000 A 
+ATOM     22  C   UNL     1      97.220 120.041 114.916  0.00  0.00    +0.000 A 
+BRANCH  20  23
+ATOM     23  O   UNL     1      99.466 119.815 111.966  0.00  0.00    +0.000 OA
+ATOM     24  C   UNL     1     100.835 120.191 111.884  0.00  0.00    +0.000 C 
+ENDBRANCH  20  23
+ENDBRANCH  14  17
+ENDBRANCH   1  14
+TORSDOF 6
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.291      3.116      7.224
+REMARK INTER + INTRA:         -10.686
+REMARK INTER:                 -10.227
+REMARK INTRA:                  -0.459
+REMARK UNBOUND:                -0.837
+REMARK  Name = 
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3
+REMARK    2  A    between atoms: C_3  and  C_4
+REMARK    3  A    between atoms: C_6  and  C_7
+REMARK    4  A    between atoms: C_8  and  N_9
+REMARK    5  A    between atoms: N_9  and  S_10
+REMARK    6  A    between atoms: S_10  and  C_13
+REMARK    7  A    between atoms: C_16  and  O_17
+REMARK    8  A    between atoms: O_17  and  C_18
+REMARK    9  A    between atoms: C_21  and  C_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N   UNL     1      96.958 122.616 117.915  0.00  0.00    +0.000 N 
+ATOM      2  H   UNL     1      96.995 122.027 118.703  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1   7
+ATOM      3  C   UNL     1      97.832 121.145 114.035  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1      98.864 121.559 114.883  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1      98.602 122.023 116.184  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1      99.777 122.445 117.025  0.00  0.00    +0.000 C 
+ATOM      7  C   UNL     1      97.267 122.103 116.622  0.00  0.00    +0.000 A 
+ATOM      8  C   UNL     1      96.222 121.628 115.808  0.00  0.00    +0.000 A 
+ATOM      9  C   UNL     1      94.784 121.592 116.250  0.00  0.00    +0.000 C 
+ATOM     10  C   UNL     1      96.517 121.170 114.513  0.00  0.00    +0.000 A 
+BRANCH   3  11
+ATOM     11  C   UNL     1      98.139 120.640 112.645  0.00  0.00    +0.000 C 
+BRANCH  11  13
+ATOM     12  C   UNL     1     100.538 120.833 111.913  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      99.554 120.151 112.516  0.00  0.00    +0.000 C 
+ENDBRANCH  11  13
+ENDBRANCH   3  11
+ENDBRANCH   1   7
+BRANCH   1  14
+ATOM     14  S   UNL     1      96.527 124.238 118.089  0.00  0.00    +0.000 S 
+ATOM     15  O   UNL     1      96.805 124.855 116.808  0.00  0.00    +0.000 OA
+ATOM     16  O   UNL     1      95.218 124.353 118.694  0.00  0.00    +0.000 OA
+BRANCH  14  17
+ATOM     17  C   UNL     1      97.729 124.855 119.240  0.00  0.00    +0.000 A 
+ATOM     18  C   UNL     1      97.508 126.076 119.882  0.00  0.00    +0.000 A 
+ATOM     19  C   UNL     1      98.471 126.567 120.765  0.00  0.00    +0.000 A 
+ATOM     20  C   UNL     1      99.654 125.858 121.000  0.00  0.00    +0.000 A 
+ATOM     21  C   UNL     1      99.873 124.647 120.338  0.00  0.00    +0.000 A 
+ATOM     22  C   UNL     1      98.914 124.146 119.453  0.00  0.00    +0.000 A 
+BRANCH  20  23
+ATOM     23  O   UNL     1     100.507 126.454 121.888  0.00  0.00    +0.000 OA
+ATOM     24  C   UNL     1     100.831 127.819 121.652  0.00  0.00    +0.000 C 
+ENDBRANCH  20  23
+ENDBRANCH  14  17
+ENDBRANCH   1  14
+TORSDOF 6
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.181      3.729      7.080
+REMARK INTER + INTRA:         -10.536
+REMARK INTER:                  -9.781
+REMARK INTRA:                  -0.755
+REMARK UNBOUND:                -0.837
+REMARK  Name = 
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3
+REMARK    2  A    between atoms: C_3  and  C_4
+REMARK    3  A    between atoms: C_6  and  C_7
+REMARK    4  A    between atoms: C_8  and  N_9
+REMARK    5  A    between atoms: N_9  and  S_10
+REMARK    6  A    between atoms: S_10  and  C_13
+REMARK    7  A    between atoms: C_16  and  O_17
+REMARK    8  A    between atoms: O_17  and  C_18
+REMARK    9  A    between atoms: C_21  and  C_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N   UNL     1      98.481 123.715 117.395  0.00  0.00    +0.000 N 
+ATOM      2  H   UNL     1      98.740 124.379 116.715  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1   7
+ATOM      3  C   UNL     1      94.524 122.203 117.588  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1      94.846 123.420 118.198  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1      96.144 123.956 118.122  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1      96.396 125.272 118.807  0.00  0.00    +0.000 C 
+ATOM      7  C   UNL     1      97.143 123.229 117.448  0.00  0.00    +0.000 A 
+ATOM      8  C   UNL     1      96.821 122.038 116.772  0.00  0.00    +0.000 A 
+ATOM      9  C   UNL     1      97.815 121.262 115.951  0.00  0.00    +0.000 C 
+ATOM     10  C   UNL     1      95.515 121.529 116.866  0.00  0.00    +0.000 A 
+BRANCH   3  11
+ATOM     11  C   UNL     1      93.120 121.653 117.673  0.00  0.00    +0.000 C 
+BRANCH  11  13
+ATOM     12  C   UNL     1      92.201 121.812 115.337  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      92.652 121.081 116.366  0.00  0.00    +0.000 C 
+ENDBRANCH  11  13
+ENDBRANCH   3  11
+ENDBRANCH   1   7
+BRANCH   1  14
+ATOM     14  S   UNL     1      99.621 123.146 118.500  0.00  0.00    +0.000 S 
+ATOM     15  O   UNL     1      98.978 122.048 119.194  0.00  0.00    +0.000 OA
+ATOM     16  O   UNL     1     100.903 122.960 117.858  0.00  0.00    +0.000 OA
+BRANCH  14  17
+ATOM     17  C   UNL     1      99.766 124.484 119.657  0.00  0.00    +0.000 A 
+ATOM     18  C   UNL     1     100.719 125.482 119.443  0.00  0.00    +0.000 A 
+ATOM     19  C   UNL     1     100.845 126.516 120.373  0.00  0.00    +0.000 A 
+ATOM     20  C   UNL     1     100.039 126.552 121.516  0.00  0.00    +0.000 A 
+ATOM     21  C   UNL     1      99.102 125.538 121.730  0.00  0.00    +0.000 A 
+ATOM     22  C   UNL     1      98.968 124.499 120.804  0.00  0.00    +0.000 A 
+BRANCH  20  23
+ATOM     23  O   UNL     1     100.269 127.621 122.339  0.00  0.00    +0.000 OA
+ATOM     24  C   UNL     1     101.620 128.039 122.491  0.00  0.00    +0.000 C 
+ENDBRANCH  20  23
+ENDBRANCH  14  17
+ENDBRANCH   1  14
+TORSDOF 6
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.111      3.094      6.930
+REMARK INTER + INTRA:         -10.443
+REMARK INTER:                 -10.120
+REMARK INTRA:                  -0.322
+REMARK UNBOUND:                -0.837
+REMARK  Name = 
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3
+REMARK    2  A    between atoms: C_3  and  C_4
+REMARK    3  A    between atoms: C_6  and  C_7
+REMARK    4  A    between atoms: C_8  and  N_9
+REMARK    5  A    between atoms: N_9  and  S_10
+REMARK    6  A    between atoms: S_10  and  C_13
+REMARK    7  A    between atoms: C_16  and  O_17
+REMARK    8  A    between atoms: O_17  and  C_18
+REMARK    9  A    between atoms: C_21  and  C_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N   UNL     1      96.949 122.542 117.935  0.00  0.00    +0.000 N 
+ATOM      2  H   UNL     1      97.025 121.982 118.740  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1   7
+ATOM      3  C   UNL     1      97.736 120.825 114.138  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1      96.423 120.924 114.610  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1      96.135 121.516 115.852  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1      94.692 121.581 116.277  0.00  0.00    +0.000 C 
+ATOM      7  C   UNL     1      97.198 121.983 116.647  0.00  0.00    +0.000 A 
+ATOM      8  C   UNL     1      98.517 121.953 116.159  0.00  0.00    +0.000 A 
+ATOM      9  C   UNL     1      99.688 122.524 116.913  0.00  0.00    +0.000 C 
+ATOM     10  C   UNL     1      98.772 121.355 114.914  0.00  0.00    +0.000 A 
+BRANCH   3  11
+ATOM     11  C   UNL     1      98.020 120.195 112.795  0.00  0.00    +0.000 C 
+BRANCH  11  13
+ATOM     12  C   UNL     1     100.434 120.210 112.085  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      99.227 120.792 112.129  0.00  0.00    +0.000 C 
+ENDBRANCH  11  13
+ENDBRANCH   3  11
+ENDBRANCH   1   7
+BRANCH   1  14
+ATOM     14  S   UNL     1      96.524 124.169 118.071  0.00  0.00    +0.000 S 
+ATOM     15  O   UNL     1      96.757 124.744 116.762  0.00  0.00    +0.000 OA
+ATOM     16  O   UNL     1      95.237 124.305 118.717  0.00  0.00    +0.000 OA
+BRANCH  14  17
+ATOM     17  C   UNL     1      97.765 124.822 119.158  0.00  0.00    +0.000 A 
+ATOM     18  C   UNL     1      98.936 124.095 119.387  0.00  0.00    +0.000 A 
+ATOM     19  C   UNL     1      99.894 124.604 120.266  0.00  0.00    +0.000 A 
+ATOM     20  C   UNL     1      99.687 125.821 120.924  0.00  0.00    +0.000 A 
+ATOM     21  C   UNL     1      98.505 126.531 120.702  0.00  0.00    +0.000 A 
+ATOM     22  C   UNL     1      97.539 126.030 119.823  0.00  0.00    +0.000 A 
+BRANCH  20  23
+ATOM     23  O   UNL     1     100.708 126.199 121.753  0.00  0.00    +0.000 OA
+ATOM     24  C   UNL     1     100.838 127.590 122.022  0.00  0.00    +0.000 C 
+ENDBRANCH  20  23
+ENDBRANCH  14  17
+ENDBRANCH   1  14
+TORSDOF 6
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -6.945      3.096      5.268
+REMARK INTER + INTRA:         -10.218
+REMARK INTER:                  -9.533
+REMARK INTRA:                  -0.685
+REMARK UNBOUND:                -0.837
+REMARK  Name = 
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3
+REMARK    2  A    between atoms: C_3  and  C_4
+REMARK    3  A    between atoms: C_6  and  C_7
+REMARK    4  A    between atoms: C_8  and  N_9
+REMARK    5  A    between atoms: N_9  and  S_10
+REMARK    6  A    between atoms: S_10  and  C_13
+REMARK    7  A    between atoms: C_16  and  O_17
+REMARK    8  A    between atoms: O_17  and  C_18
+REMARK    9  A    between atoms: C_21  and  C_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N   UNL     1      97.555 123.323 116.867  0.00  0.00    +0.000 N 
+ATOM      2  H   UNL     1      97.488 123.852 116.039  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1   7
+ATOM      3  C   UNL     1      98.692 125.145 120.524  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1      99.567 124.275 119.866  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1      99.225 123.682 118.638  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1     100.231 122.761 118.002  0.00  0.00    +0.000 C 
+ATOM      7  C   UNL     1      97.958 123.946 118.084  0.00  0.00    +0.000 A 
+ATOM      8  C   UNL     1      97.093 124.870 118.698  0.00  0.00    +0.000 A 
+ATOM      9  C   UNL     1      95.767 125.274 118.111  0.00  0.00    +0.000 C 
+ATOM     10  C   UNL     1      97.465 125.446 119.924  0.00  0.00    +0.000 A 
+BRANCH   3  11
+ATOM     11  C   UNL     1      99.087 125.778 121.837  0.00  0.00    +0.000 C 
+BRANCH  11  13
+ATOM     12  C   UNL     1     100.455 127.741 121.060  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      99.385 127.244 121.696  0.00  0.00    +0.000 C 
+ENDBRANCH  11  13
+ENDBRANCH   3  11
+ENDBRANCH   1   7
+BRANCH   1  14
+ATOM     14  S   UNL     1      97.191 121.676 116.853  0.00  0.00    +0.000 S 
+ATOM     15  O   UNL     1      97.997 121.107 115.792  0.00  0.00    +0.000 OA
+ATOM     16  O   UNL     1      97.245 121.132 118.192  0.00  0.00    +0.000 OA
+BRANCH  14  17
+ATOM     17  C   UNL     1      95.503 121.639 116.305  0.00  0.00    +0.000 A 
+ATOM     18  C   UNL     1      94.471 121.796 117.233  0.00  0.00    +0.000 A 
+ATOM     19  C   UNL     1      93.146 121.738 116.797  0.00  0.00    +0.000 A 
+ATOM     20  C   UNL     1      92.845 121.512 115.450  0.00  0.00    +0.000 A 
+ATOM     21  C   UNL     1      93.885 121.338 114.533  0.00  0.00    +0.000 A 
+ATOM     22  C   UNL     1      95.215 121.395 114.959  0.00  0.00    +0.000 A 
+BRANCH  20  23
+ATOM     23  O   UNL     1      91.508 121.481 115.164  0.00  0.00    +0.000 OA
+ATOM     24  C   UNL     1      90.806 120.288 115.492  0.00  0.00    +0.000 C 
+ENDBRANCH  20  23
+ENDBRANCH  14  17
+ENDBRANCH   1  14
+TORSDOF 6
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.824      3.124      5.010
+REMARK INTER + INTRA:         -10.055
+REMARK INTER:                  -9.493
+REMARK INTRA:                  -0.562
+REMARK UNBOUND:                -0.837
+REMARK  Name = 
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_3
+REMARK    2  A    between atoms: C_3  and  C_4
+REMARK    3  A    between atoms: C_6  and  C_7
+REMARK    4  A    between atoms: C_8  and  N_9
+REMARK    5  A    between atoms: N_9  and  S_10
+REMARK    6  A    between atoms: S_10  and  C_13
+REMARK    7  A    between atoms: C_16  and  O_17
+REMARK    8  A    between atoms: O_17  and  C_18
+REMARK    9  A    between atoms: C_21  and  C_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N   UNL     1      97.551 123.274 116.854  0.00  0.00    +0.000 N 
+ATOM      2  H   UNL     1      97.527 123.758 115.997  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1   7
+ATOM      3  C   UNL     1      98.619 125.354 120.391  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1      97.340 125.503 119.843  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1      96.953 124.801 118.688  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1      95.557 125.022 118.172  0.00  0.00    +0.000 C 
+ATOM      7  C   UNL     1      97.889 123.962 118.056  0.00  0.00    +0.000 A 
+ATOM      8  C   UNL     1      99.155 123.749 118.630  0.00  0.00    +0.000 A 
+ATOM      9  C   UNL     1     100.168 122.791 118.063  0.00  0.00    +0.000 C 
+ATOM     10  C   UNL     1      99.512 124.465 119.785  0.00  0.00    +0.000 A 
+BRANCH   3  11
+ATOM     11  C   UNL     1      99.008 126.111 121.639  0.00  0.00    +0.000 C 
+BRANCH  11  13
+ATOM     12  C   UNL     1     100.105 127.897 120.248  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1     100.046 127.163 121.368  0.00  0.00    +0.000 C 
+ENDBRANCH  11  13
+ENDBRANCH   3  11
+ENDBRANCH   1   7
+BRANCH   1  14
+ATOM     14  S   UNL     1      97.189 121.627 116.908  0.00  0.00    +0.000 S 
+ATOM     15  O   UNL     1      97.960 121.023 115.841  0.00  0.00    +0.000 OA
+ATOM     16  O   UNL     1      97.290 121.129 118.262  0.00  0.00    +0.000 OA
+BRANCH  14  17
+ATOM     17  C   UNL     1      95.484 121.571 116.419  0.00  0.00    +0.000 A 
+ATOM     18  C   UNL     1      95.157 121.437 115.067  0.00  0.00    +0.000 A 
+ATOM     19  C   UNL     1      93.813 121.421 114.689  0.00  0.00    +0.000 A 
+ATOM     20  C   UNL     1      92.799 121.551 115.644  0.00  0.00    +0.000 A 
+ATOM     21  C   UNL     1      93.138 121.702 116.991  0.00  0.00    +0.000 A 
+ATOM     22  C   UNL     1      94.481 121.718 117.380  0.00  0.00    +0.000 A 
+BRANCH  20  23
+ATOM     23  O   UNL     1      91.530 121.516 115.133  0.00  0.00    +0.000 OA
+ATOM     24  C   UNL     1      90.756 120.356 115.409  0.00  0.00    +0.000 C 
+ENDBRANCH  20  23
+ENDBRANCH  14  17
+ENDBRANCH   1  14
+TORSDOF 6
+ENDMDL
