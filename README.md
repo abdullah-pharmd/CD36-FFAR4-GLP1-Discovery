@@ -8,7 +8,7 @@
 
 This repository archives the code, prepared structures, docked poses, continuum electrostatic logs, benchmarking tables, and explicit-water molecular dynamics outputs supporting the computational pharmacology manuscript:
 
-> *Structure-Based Prioritization of Hepatic CD36 Lipid-Tunnel Modulators and Non-Covalent DPP-4 Inhibitors at Plasma pH 7.4: Unspiked Empirical Network Auditing, PROPKA Electrostatic Verification, Size-Matched Docking Validation, and 50 ns Explicit-Water Molecular Dynamics* (submitted to *Molecular Diversity*, Springer Nature).
+> *Structure-Based Prioritization and 50 ns Molecular Dynamics Evaluation of Putative Hepatic CD36 Lipid-Tunnel and Non-Covalent DPP-4 Dual-Target Ligands at Plasma pH 7.4* (submitted to *In Silico Pharmacology*, Springer Nature; Manuscript ID `e5855479-0e67-427a-a1f1-f43c0e3fc982`).
 
 The study evaluates 24 clinical gliptins, hepatoprotective phytochemicals, and native crystallographic controls against human soluble CD36 (PDB: 5LGD, 2.07 Å) and human DPP-4 (PDB: 4A5S, 1.62 Å) at physiological plasma pH 7.4. The workflow separates empirical single-protein ChEMBL/Open Targets/STRING v12.0 network enrichment from hypothesis-driven bridge graphs, verifies pocket micro-pKa states with continuum PROPKA 3.5, validates AutoDock Vina v1.2.7 via symmetry-corrected redocking, alternate-rotamer/multi-seed stability checks, and a size-matched N = 60 PubChem BioAssay benchmark, applies exact Daina–Zoete BOILED-Egg and transporter-aware pharmacokinetic gating, and tests dynamic pose retention across 400 ns (8 × 50 ns) of explicit-water OpenMM 8 molecular dynamics with end-point OBC2 MM-GBSA rescoring.
 
@@ -20,7 +20,8 @@ All results in this repository represent falsifiable dry-lab hypotheses awaiting
 | :--- | :--- |
 | `protocol_b_hepatic_cd36_dpp4/` | Primary hepatic CD36 (5LGD) and vascular DPP-4 (4A5S) plasma pH 7.4 docking pipeline, PROPKA 3.5 logs, N = 60 PubChem BioAssay validation, Val546 altLoc B and 3-seed audits, docked PDBQT poses, PyMOL sessions, and figure generation scripts. |
 | `protocol_b_hepatic_cd36_dpp4/colab_md/` | Input bundles, OpenMM 8 / OpenFF Sage 2.2.0 / AmberTools simulation notebooks, RMSD/RMSF/H-bond/water-bridge logs, and OBC2 MM-GBSA summaries for all 8 × 50 ns trajectories. |
-| `protocol_b_hepatic_cd36_dpp4/submission_molecular_diversity/` | Complete 8-sheet Supplementary Data Workbook (`04_Supplementary_Tables.xlsx`), Graphical Abstract, and 300-DPI LZW TIFF figures (`figures_300dpi_tiff/`). |
+| `protocol_b_hepatic_cd36_dpp4/supplementary/` | Complete 8-sheet Supplementary Data Workbook (`04_Supplementary_Tables.xlsx`), Graphical Abstract (`Graphical_Abstract_300dpi.png`), and figure generation script (`02_generate_graphical_abstract.py`). |
+| `openbind_challenge1_v2/` | OpenADMET × OpenBind Blind Challenge 1 (v2 hybrid Boltz-2 + PoseBusters + Kabsch holo-analog tethering on ZIKV NS2B-NS3 `PDB: 29HN`; `#60/79` live blind rank, `99.0%` live PB validity, `2,020`-sample confidence-paradox audit, `METHOD_REPORT_V2.md`). |
 | `scripts/` | Shared structural preparation utilities (`structural_prep_utils.py`, strict alternate-conformation cleaning, Hungarian heavy-atom RMSD, exact BOILED-Egg geometry) and companion salivary pH 6.8 FFAR4 (8G59) / CD36 (5LGD) conformer-sensitivity scripts (`07_audit_8g59_phe115_and_fix_admet.py`). |
 | `structures/`, `ligands/`, `results/` | Cleaned receptor structures, protonated ligand libraries, and backing CSV/JSON outputs for the shared structural utilities and companion FFAR4/CD36 sensitivity dataset. |
 
@@ -43,6 +44,7 @@ The root `scripts/` and `results/` folders also archive an exploratory structura
 Install pinned Python dependencies from `requirements.txt`, along with OpenBabel (`obabel` on `PATH` or via `OBABEL_EXE`) and AutoDock Vina v1.2.7 (`vina` on `PATH` or `scripts/vina.exe`):
 
 ```bash
+git clone https://github.com/abdullah-pharmd/CD36-FFAR4-GLP1-Discovery.git && cd CD36-FFAR4-GLP1-Discovery
 pip install -r requirements.txt
 
 # 1. Re-run N=60 PubChem BioAssay bootstrap/scaffold & Val546 altLoc B / 3-seed audits
@@ -52,7 +54,7 @@ python protocol_b_hepatic_cd36_dpp4/03_hardening_audits_protocol_b.py
 python protocol_b_hepatic_cd36_dpp4/02_figures_and_manuscript_protocol_b.py
 
 # 3. Regenerate Graphical Abstract
-python protocol_b_hepatic_cd36_dpp4/submission_molecular_diversity/02_generate_graphical_abstract.py
+python protocol_b_hepatic_cd36_dpp4/supplementary/02_generate_graphical_abstract.py
 
 # 4. Run companion 8G59 Phe115 Conformer A/B sensitivity & ADMET verification script
 python scripts/07_audit_8g59_phe115_and_fix_admet.py
