@@ -19,14 +19,8 @@ __pycache__/
 *.pyc
 .DS_Store
 
-# Internal manuscript packaging & editorial helper files (keep local only)
-protocol_b_hepatic_cd36_dpp4/submission_molecular_diversity/01_stylometric_and_ai_tell_audit.py
-protocol_b_hepatic_cd36_dpp4/submission_molecular_diversity/01_Title_Page_Molecular_Diversity.docx
-protocol_b_hepatic_cd36_dpp4/submission_molecular_diversity/02_Manuscript_Molecular_Diversity.docx
-protocol_b_hepatic_cd36_dpp4/submission_molecular_diversity/03_Cover_Letter_Molecular_Diversity.docx
-protocol_b_hepatic_cd36_dpp4/submission_molecular_diversity/03_build_submission_package.py
-protocol_b_hepatic_cd36_dpp4/submission_molecular_diversity/figures_submission/
-protocol_b_hepatic_cd36_dpp4/submission_journal_molecular_modeling/
+# Internal manuscript packaging & journal-specific submission packets (keep local only)
+protocol_b_hepatic_cd36_dpp4/submission_*/
 manuscript/CD36_FFAR4_GLP1_Manuscript_Solo_Author.docx
 manuscript/CD36_FFAR4_GLP1_Manuscript_Solo_Author.pdf
 manuscript/manuscript_academic_solo.html
