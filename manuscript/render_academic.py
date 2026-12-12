@@ -632,6 +632,13 @@ def generate_word_document(metadata, body, vancouver_refs, out_path, is_solo=Fal
     doc = docx.Document()
     
     # 1-inch margins
+    import datetime as _dt
+    doc.core_properties.author = "Muhammad Abdullah Khan"
+    doc.core_properties.last_modified_by = "Muhammad Abdullah Khan"
+    doc.core_properties.title = str(metadata.get("title", ""))[:250]
+    doc.core_properties.comments = ""
+    doc.core_properties.created = _dt.datetime.now(_dt.timezone.utc).replace(tzinfo=None)
+    doc.core_properties.modified = doc.core_properties.created
     for section in doc.sections:
         section.top_margin = Inches(1.0)
         section.bottom_margin = Inches(1.0)

@@ -1321,6 +1321,14 @@ def render_docx(art, figs, m, tables, title, abstract, sec1, sec2, sec3):
     (t1_h, t1_r), (t2_h, t2_r), (t3_h, t3_r), (t4_h, t4_r) = tables
 
     doc = docx.Document()
+    # Honest document properties instead of the python-docx template defaults (2013, 'python-docx')
+    import datetime as _dt
+    doc.core_properties.author = "Muhammad Abdullah Khan"
+    doc.core_properties.last_modified_by = "Muhammad Abdullah Khan"
+    doc.core_properties.title = str(title)[:250]
+    doc.core_properties.comments = ""
+    doc.core_properties.created = _dt.datetime.now(_dt.timezone.utc).replace(tzinfo=None)
+    doc.core_properties.modified = doc.core_properties.created
     for sec in doc.sections:
         sec.top_margin = Inches(0.65)
         sec.bottom_margin = Inches(0.65)
