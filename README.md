@@ -66,3 +66,5 @@ The 8 × 50 ns explicit-water OpenMM 8 MD simulations (AMBER ff14SB / TIP3P / Op
 ## Software & Authorship
 
 All analyses, scripts, structural preparations, and simulations were executed and verified by Muhammad Abdullah Khan using open-source scientific software (RDKit, OpenBabel, PROPKA 3.5, AutoDock Vina v1.2.7, PyMOL Open-Source, OpenMM 8, OpenFF Sage 2.2.0, AmberTools, MDTraj, SciPy, NetworkX, and Matplotlib).
+
+**AI assistance.** AI coding and editing assistants were used to help write and refactor scripts and documentation, under the author's review. Reported numbers come from the result files in `results/` and `protocol_b_hepatic_cd36_dpp4/`.
