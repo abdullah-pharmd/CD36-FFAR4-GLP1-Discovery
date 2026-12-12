@@ -201,18 +201,24 @@ def parse_qmd(qmd_path, bib_entries, is_solo=False):
         )
         body = re.sub(r'# 6\. Declarations.*?(?=\n# References|\Z)', f"# 6. Declarations {{.unnumbered}}\n\n{solo_declarations}\n\n", body, flags=re.DOTALL)
     else:
+        # Co-author names and contact details are not stored in the public repository.
+        # Put them in manuscript/authors_private.json (keys: "authors", "correspondence") to build the co-authored edition.
+        _co_authors = [{"name": "Muhammad Abdullah Khan", "affil": "1", "role": "First Author & Principal Investigator", "corr": True, "email": "abdullah.khan.pharmd@gmail.com"}]
+        _co_correspondence = "Muhammad Abdullah Khan, Faculty of Pharmaceutical Sciences, Government College University Faisalabad (GCUF), Pakistan. Email: abdullah.khan.pharmd@gmail.com"
+        _private_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "authors_private.json")
+        if os.path.exists(_private_file):
+            import json
+            with open(_private_file, encoding="utf-8") as _fh:
+                _private = json.load(_fh)
+            _co_authors = _private["authors"]
+            _co_correspondence = _private["correspondence"]
         metadata = {
             "title": "Structure-Based Identification of Lingual FFAR4 (GPR120) Agonists and Reversible CD36 Lipid-Chaperone Modulators to Sustain Endogenous GLP-1 Secretion: Integrated Empirical Network Pharmacology, Deterministic Salivary-pH Docking, ChEMBL ROC-AUC Benchmarking, and Ligand-Efficiency Filtering",
-            "authors": [
-                {"name": "Muhammad Abdullah Khan", "affil": "1", "role": "First Author & Principal Investigator", "email": "abdullah.khan.pharmd@gmail.com"},
-                {"name": "Dr. [supervisor A]", "affil": "1", "role": "Co-Supervisor (Medicinal Chemistry & Molecular Modeling)", "corr": True, "email": "[email withheld]"},
-                {"name": "Dr. [supervisor B]", "affil": "1", "role": "Co-Supervisor (Pharmaceutical Technology & Formulation Design)"},
-                {"name": "Dr. [supervisor C]", "affil": "1", "role": "Advisory Supervisor (Clinical Pharmacology & Incretin Therapeutics)"}
-            ],
+            "authors": _co_authors,
             "affiliations": [
                 "Department of Pharmacy, Faculty of Pharmaceutical Sciences, Government College University Faisalabad (GCUF), Allama Iqbal Road, 38000 Faisalabad, Pakistan"
             ],
-            "correspondence": "Dr. [supervisor A], Assistant Professor of Pharmaceutical Chemistry, Department of Pharmacy, GCUF. Email: [email withheld] | First Author: Muhammad Abdullah Khan (GCUF; Email: abdullah.khan.pharmd@gmail.com).",
+            "correspondence": _co_correspondence,
             "keywords": [
                 "FFAR4 / GPR120 Active Agonism", "CD36 Reversible Lipid Chaperone", "GLP-1 Receptor Agonists",
                 "Post-GLP-1 Weight Rebound", "Ligand Efficiency (LE)", "Lipophilic Ligand Efficiency (LLE)",

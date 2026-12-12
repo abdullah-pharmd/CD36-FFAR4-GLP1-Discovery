@@ -205,9 +205,7 @@ By enforcing `altLoc`-clean structure surgery, salivary `pH 6.8` receptor/ligand
 
 ### Authors' Contributions {.unnumbered}
 * **Muhammad Abdullah Khan:** Conceptualized the study, engineered the `altLoc`-clean physiological-pH preparation pipeline, executed live ChEMBL/OpenTargets/STRING API network auditing, conducted deterministic AutoDock Vina docking (`--seed 42`) and ChEMBL5339 ROC-AUC benchmarking, performed Hungarian RMSD and 3D polar/clash analyses, and drafted the manuscript.
-* **Dr. [supervisor A]:** Supervised medicinal chemistry and structural interaction analysis.
-* **Dr. [supervisor B]:** Supervised salivary formulation and biopharmaceutic modeling.
-* **Dr. [supervisor C]:** Provided clinical incretin pharmacology oversight.
+* **Supervisors:** Supervised medicinal chemistry, structural interaction analysis, salivary formulation and biopharmaceutic modeling, and provided clinical incretin pharmacology oversight.
 
 ### Funding & Conflicts of Interest {.unnumbered}
 Conducted at Government College University Faisalabad (GCUF) with open-source toolchains and zero external funding. The authors declare no competing interests.
