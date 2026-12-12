@@ -1,26 +1,13 @@
-# Exclude large executables, personal scholarship notes, workspace agent files, and temporary files
+# Large executables and local tool binaries
 scripts/*.exe
-manuscript/test.pdf
-applications/
-SCHOLARSHIP_STRATEGY_AND_PROFILE_AUDIT.md
-TEACHING_GUIDE_HOW_EVERYTHING_WORKS.md
-PROJECT_COMPLETION_SUMMARY.md
-freelance_engine/
-openbind_challenge_1/
-private_reference_archive/
-GEMINI.md
-AGENTS.md
-PROJECT_HANDOFF.md
-handoff.md
-PROGRESS_SO_FAR.md
-.agents/
-.licenses/
+
+# Python and OS clutter
 __pycache__/
 *.pyc
 .DS_Store
 
-# Internal manuscript packaging & journal-specific submission packets (keep local only)
-protocol_b_hepatic_cd36_dpp4/submission_*/
-manuscript/CD36_FFAR4_GLP1_Manuscript_Solo_Author.docx
-manuscript/CD36_FFAR4_GLP1_Manuscript_Solo_Author.pdf
-manuscript/manuscript_academic_solo.html
+# Generated manuscript renders (rebuild with the generator scripts)
+manuscript/*.docx
+manuscript/*.pdf
+manuscript/*.html
+protocol_b_hepatic_cd36_dpp4/manuscript/
