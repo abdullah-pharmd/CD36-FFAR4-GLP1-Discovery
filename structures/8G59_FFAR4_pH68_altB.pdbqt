@@ -1,4 +1,4 @@
-REMARK  Name = <HOME>\Documents\Projects\CD36 FFAR4 GLP1 Discovery\structures\8G59_FFAR4_clean_altB.pdb
+REMARK  Name = 8G59_FFAR4_clean_altB.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  N   THR A   1      94.889 136.505 131.969  0.00  0.00    +0.000 N 
@@ -426,7 +426,7 @@ ATOM    422  H   ARG A  46      93.700 103.738  96.799  0.00  0.00    +0.000 HD
 ATOM    423  H   ALA A  47      92.704  98.567  97.237  0.00  0.00    +0.000 HD
 ATOM    424  H   ALA A  48      92.513  96.015  96.905  0.00  0.00    +0.000 HD
 TER 
-REMARK  Name = <HOME>\Documents\Projects\CD36 FFAR4 GLP1 Discovery\structures\8G59_FFAR4_clean_altB.pdb
+REMARK  Name = 8G59_FFAR4_clean_altB.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  N   GLN B   1      99.637 105.183 101.059  0.00  0.00    +0.000 N 
@@ -2055,7 +2055,7 @@ ATOM   1623  H   ASN B 103     102.070 131.374 124.182  0.00  0.00    +0.000 HD
 ATOM   1624  H   ASN B 103     100.662 130.932 125.036  0.00  0.00    +0.000 HD
 ATOM   1625  H   PHE B 104     102.993 136.644 123.099  0.00  0.00    +0.000 HD
 TER 
-REMARK  Name = <HOME>\Documents\Projects\CD36 FFAR4 GLP1 Discovery\structures\8G59_FFAR4_clean_altB.pdb
+REMARK  Name = 8G59_FFAR4_clean_altB.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  N   GLY C   1     110.105 100.739  97.169  0.00  0.00    +0.000 N 
@@ -2350,7 +2350,7 @@ ATOM    289  H   GLN C  32      90.301 128.652 137.664  0.00  0.00    +0.000 HD
 ATOM    290  H   GLN C  32      94.721 132.900 136.347  0.00  0.00    +0.000 HD
 ATOM    291  H   GLN C  32      93.121 133.409 136.642  0.00  0.00    +0.000 HD
 TER 
-REMARK  Name = <HOME>\Documents\Projects\CD36 FFAR4 GLP1 Discovery\structures\8G59_FFAR4_clean_altB.pdb
+REMARK  Name = 8G59_FFAR4_clean_altB.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  N   ALA D   1      96.091 139.215 119.337  0.00  0.00    +0.000 N 

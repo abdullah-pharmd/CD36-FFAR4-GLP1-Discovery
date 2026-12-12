@@ -8,6 +8,7 @@ execution on Google Colab Pro (L4 / A100 GPU).
 import os
 import sys
 import glob
+import shutil
 import json
 import zipfile
 import subprocess
@@ -22,7 +23,7 @@ STRUCT_DIR = os.path.join(ROOT_DIR, "structures")
 SDF_DIR = os.path.join(PROT_B_DIR, "ligands", "sdf")
 POSES_DPP4 = os.path.join(PROT_B_DIR, "results", "poses", "DPP4_4A5S")
 POSES_CD36 = os.path.join(PROT_B_DIR, "results", "poses", "CD36_5LGD")
-OBABEL_EXE = r"<HOME>\AppData\Local\Programs\Python\Python312\Scripts\obabel.exe"
+OBABEL_EXE = os.environ.get("OBABEL_EXE") or shutil.which("obabel") or "obabel"
 
 LIG_OUT_DIR = os.path.join(COLAB_DIR, "docked_ligands_pH74_sdf")
 os.makedirs(LIG_OUT_DIR, exist_ok=True)

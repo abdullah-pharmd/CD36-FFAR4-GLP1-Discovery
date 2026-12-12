@@ -1,4 +1,4 @@
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  N   ARG A  40     -20.426  43.583  62.130  0.00  0.00    +0.000 NA
@@ -238,7 +238,7 @@ ATOM    234  OD2 ASP A  65       3.286   0.079  53.700  0.00  0.00    +0.000 OA
 ATOM    235  N   HIS A  66       1.439   1.300  58.444  0.00  0.00    +0.000 NA
 ATOM    236  CA  HIS A  66      -0.005   1.282  58.640  0.00  0.00    +0.000 C 
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CA  HIS A  66       0.003   1.159  58.740  0.00  0.00    +0.000 C 
@@ -1331,7 +1331,7 @@ ATOM   1087  OD2 ASP A 192      33.293  30.576  71.150  0.00  0.00    +0.000 OA
 ATOM   1088  N   ILE A 193      35.632  26.286  67.881  0.00  0.00    +0.000 NA
 ATOM   1089  CA  ILE A 193      36.758  25.994  67.009  0.00  0.00    +0.000 C 
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CA  ILE A 193      36.787  25.954  67.052  0.00  0.00    +0.000 C 
@@ -1760,7 +1760,7 @@ ATOM    423  OD1 ASP A 243      16.430  40.420  85.074  0.00  0.00    +0.000 OA
 ATOM    424  OD2 ASP A 243      17.680  38.055  84.425  0.00  0.00    +0.000 OA
 ATOM    425  OD2 ASP A 243      18.024  41.161  86.412  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CB  ILE A 193      38.128  26.071  67.777  0.00  0.00    +0.000 C 
@@ -1771,25 +1771,25 @@ ATOM      5  CG2 ILE A 193      39.297  25.342  67.216  0.00  0.00    +0.000 C
 ATOM      6  CD1 ILE A 193      39.212  27.501  69.722  0.00  0.00    +0.000 C 
 ATOM      7  CD1 ILE A 193      38.728  28.338  67.964  0.00  0.00    +0.000 C 
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CB  ILE A 193      38.062  25.828  67.972  0.00  0.00    +0.000 C 
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CA  SER A 212      22.928  18.145  63.362  0.00  0.00    +0.000 C 
 ATOM      2  CB  SER A 212      21.924  17.086  63.375  0.00  0.00    +0.000 C 
 ATOM      3  OG  SER A 212      22.322  15.829  62.877  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CB  SER A 212      21.810  17.118  63.181  0.00  0.00    +0.000 C 
 ATOM      2  OG  SER A 212      21.073  17.273  62.262  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CA  ASP A 243      18.669  41.331  83.063  0.00  0.00    +0.000 C 
@@ -2323,7 +2323,7 @@ ATOM    528  CA  SER A 312      26.374   9.785  48.577  0.00  0.00    +0.000 C
 ATOM    529  CB  SER A 312      25.256   9.936  47.622  0.00  0.00    +0.000 C 
 ATOM    530  OG  SER A 312      25.110  11.058  46.885  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CA  SER A 312      26.430   9.783  48.586  0.00  0.00    +0.000 C 
@@ -2432,13 +2432,13 @@ ATOM    103  CA  SER A 323      29.078  20.761  42.435  0.00  0.00    +0.000 C
 ATOM    104  CB  SER A 323      27.701  20.866  43.023  0.00  0.00    +0.000 C 
 ATOM    105  OG  SER A 323      27.376  19.911  43.930  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CB  SER A 312      25.095   9.943  47.759  0.00  0.00    +0.000 C 
 ATOM      2  OG  SER A 312      24.123  10.579  48.191  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CA  SER A 323      29.118  20.764  42.449  0.00  0.00    +0.000 C 
@@ -3675,13 +3675,13 @@ ATOM   1231  CA  SER A 473      -2.868  25.204  53.500  0.00  0.00    +0.000 C
 ATOM   1232  CB  SER A 473      -1.433  25.492  53.752  0.00  0.00    +0.000 C 
 ATOM   1233  OG  SER A 473      -0.732  24.580  54.471  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CB  SER A 323      27.616  20.826  42.877  0.00  0.00    +0.000 C 
 ATOM      2  OG  SER A 323      26.723  20.346  42.141  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CA  GLU A 347      26.360  19.574  38.285  0.00  0.00    +0.000 C 
@@ -3693,22 +3693,22 @@ ATOM      6  CD  GLU A 347      22.860  20.034  39.081  0.00  0.00    +0.000 C
 ATOM      7  OE1 GLU A 347      22.534  19.990  40.289  0.00  0.00    +0.000 OA
 ATOM      8  OE2 GLU A 347      21.777  20.370  39.928  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CB  GLU A 347      25.326  19.465  39.415  0.00  0.00    +0.000 C 
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  OE1 GLU A 347      22.986  18.740  40.787  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  OE2 GLU A 347      22.349  20.823  38.248  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CA  SER A 473      -2.914  25.198  53.530  0.00  0.00    +0.000 C 
@@ -6054,26 +6054,26 @@ ATOM   2340  CG  PRO A 766      -9.625  56.970  62.318  0.00  0.00    +0.000 C
 ATOM   2341  CD  PRO A 766      -8.629  56.760  61.232  0.00  0.00    +0.000 C 
 ATOM   2342  N   ALA A 767      -7.495  54.797  63.864  0.00  0.00    +0.000 NA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CB  SER A 473      -1.371  25.496  53.598  0.00  0.00    +0.000 C 
 ATOM      2  OG  SER A 473      -0.777  25.620  52.505  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CA  SER A 485      -1.850   4.998  47.996  0.00  0.00    +0.000 C 
 ATOM      2  CB  SER A 485      -0.414   5.218  48.135  0.00  0.00    +0.000 C 
 ATOM      3  OG  SER A 485       0.104   5.980  49.057  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CB  SER A 485      -0.349   4.906  48.255  0.00  0.00    +0.000 C 
 ATOM      2  OG  SER A 485       0.159   3.991  48.543  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CA  VAL A 546       8.190  42.592  50.247  0.00  0.00    +0.000 C 
@@ -6082,19 +6082,19 @@ ATOM      3  CG1 VAL A 546      10.207  43.471  48.944  0.00  0.00    +0.000 C
 ATOM      4  CG2 VAL A 546       9.794  43.232  48.406  0.00  0.00    +0.000 C 
 ATOM      5  CG2 VAL A 546       8.119  44.846  49.062  0.00  0.00    +0.000 C 
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CB  VAL A 546       9.000  43.845  49.798  0.00  0.00    +0.000 C 
 ATOM      2  CG1 VAL A 546       9.540  44.646  50.457  0.00  0.00    +0.000 C 
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CD  GLN A 731       9.242  58.382  63.440  0.00  0.00    +0.000 C 
 ATOM      2  OE1 GLN A 731       8.424  57.827  64.189  0.00  0.00    +0.000 OA
 TER 
-REMARK  Name = <HOME>\.gemini\antigravity\scratch\cd36_ffar4_glp1_study\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  CD  GLN A 731      10.112  59.157  63.019  0.00  0.00    +0.000 C 

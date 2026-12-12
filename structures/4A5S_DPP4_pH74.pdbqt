@@ -1,4 +1,4 @@
-REMARK  Name = <HOME>\Documents\Projects\CD36 FFAR4 GLP1 Discovery\structures\4A5S_DPP4_clean.pdb
+REMARK  Name = 4A5S_DPP4_clean.pdb
 REMARK                            x       y       z     vdW  Elec       q    Type
 REMARK                         _______ _______ _______ _____ _____    ______ ____
 ATOM      1  N   ARG A   1     -20.426  43.583  62.130  0.00  0.00    +0.000 N 

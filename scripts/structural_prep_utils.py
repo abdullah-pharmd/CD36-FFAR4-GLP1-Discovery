@@ -16,7 +16,7 @@ from rdkit.Chem.FilterCatalog import FilterCatalog, FilterCatalogParams
 OBABEL_EXE = (
     os.environ.get("OBABEL_EXE")
     or shutil.which("obabel")
-    or r"<HOME>\AppData\Local\Programs\Python\Python312\Scripts\obabel.exe"
+    or "obabel"  # install OpenBabel and put it on PATH, or set OBABEL_EXE
 )
 
 # Exact published Daina & Zoete (ChemMedChem 2016, 11:1117-1121; PMC5089604) BOILED-Egg ellipses:
