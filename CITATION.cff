@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below. A citation for the associated manuscript will be added once it is published."
+title: "Hepatic CD36 and Vascular DPP-4 Structure-Based Drug Discovery"
+type: software
+authors:
+  - family-names: "Khan"
+    given-names: "Muhammad Abdullah"
+    orcid: "https://orcid.org/0009-0009-8867-6526"
+    affiliation: "Government College University Faisalabad, Pakistan"
+repository-code: "https://github.com/abdullah-pharmd/CD36-FFAR4-GLP1-Discovery"
+license: MIT
+abstract: "Code, prepared structures, docked poses, benchmark tables and molecular dynamics outputs for a computational study of human CD36 (PDB 5LGD) and DPP-4 (PDB 4A5S) at plasma pH 7.4. All results are dry-lab hypotheses awaiting experimental validation."
+keywords:
+  - molecular docking
+  - molecular dynamics
+  - CD36
+  - DPP-4
+  - AutoDock Vina
+  - OpenMM
